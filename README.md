@@ -204,6 +204,34 @@ Dockerfile, docker-compose.yml
 .github/workflows/ci.yml
 ```
 
+## Tested on
+
+Runs done in December 2026:
+
+- **Windows 11, Python 3.11.3:** `py run.py setup`, `py run.py demo` and `py run.py test` pass
+  (16 tests passed; the Spark parity test is skipped without `pyspark`). This run found that
+  numpy 2.5 needs Python 3.12, so `requirements.txt` now allows numpy 2.4 on Python 3.11.
+- **Docker Desktop 29.5.3 on Windows 11 (6 GB memory, 12 CPUs):** `py run.py up` built the image and ran
+  Kafka, the producer, the Spark stream and the gold job together. The producer sent 20,249 events through
+  Kafka, and the lake ended with the same counts as the light engine on the same data:
+
+  | Table | Rows |
+  |---|---|
+  | bronze.payments / bronze.chargebacks | 20,097 / 152 |
+  | quarantine.payments | 74 |
+  | silver.payments / silver.chargebacks | 19,926 / 152 |
+  | gold.merchant_daily | 2,077 |
+  | gold.payments_hourly | 168 |
+  | gold.fraud_alerts | 221 |
+
+  Model performance in gold matched too: 221 flagged, precision 0.3484, recall 0.6696.
+  A gold refresh that runs while the stream is still arriving shows partial totals (one showed 1,477
+  merchant-day rows); the next refresh after the stream finished had 2,077. In the first minute Spark
+  logs a heartbeat `NullPointerException` marked "Ignoring error"; it does not stop the job.
+  `py run.py down` removed every container.
+- **CI (Ubuntu, Python 3.12):** lint, unit tests, the light pipeline, the Spark parity test and the
+  Docker image build on every push.
+
 ## Not done yet
 
 - A dashboard on the gold tables.
