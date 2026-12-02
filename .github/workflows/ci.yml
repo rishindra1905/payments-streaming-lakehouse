@@ -1,0 +1,52 @@
+# Runs on every push and pull request. Everything uses synthetic data generated in the job,
+# so CI needs no secrets and no external services.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    # Lint, the light engine tests, and the full demo pipeline end to end.
+    runs-on: ubuntu-latest
+    env:
+      LAKEHOUSE_DATA_DIR: ${{ github.workspace }}/ci-data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -q
+      - run: python -m lakehouse generate
+      - run: python -m lakehouse run-lite
+      - run: python -m lakehouse report
+
+  spark:
+    # The Spark job on the same data: must build the same lake as the light engine.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - run: pip install -r requirements-spark.txt -r requirements-dev.txt
+      - run: pytest -q -m spark
+
+  docker:
+    # The compose file is valid and the image builds (jars downloaded at build time).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose config --quiet
+      - run: docker compose build

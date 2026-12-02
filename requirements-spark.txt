@@ -1,0 +1,5 @@
+# The Spark engine and the Kafka producer. Spark also needs Java 17 or 21 (the Docker image has it).
+-r requirements.txt
+pyspark==4.0.1
+delta-spark==4.0.1
+confluent-kafka~=2.16.0

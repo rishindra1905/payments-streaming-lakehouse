@@ -1,0 +1,16 @@
+[project]
+name = "payments-streaming-lakehouse"
+version = "0.1.0"
+description = "Streaming card payments into a Delta Lake bronze/silver/gold lakehouse with Kafka and Spark Structured Streaming, scored by a cost-sensitive fraud model in flight."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["spark: needs pyspark, delta-spark and Java (skipped when they are missing)"]

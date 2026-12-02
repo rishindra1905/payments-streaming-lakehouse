@@ -1,0 +1,7 @@
+# Core: the generator, the light engine (DuckDB + delta-rs), model training and the report.
+numpy~=2.5
+pandas~=3.1
+pyarrow~=26.0
+duckdb~=2.0.1
+deltalake~=1.7.0
+scikit-learn~=1.9.0

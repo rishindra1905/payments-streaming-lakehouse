@@ -1,0 +1,301 @@
+merchant_id,merchant_name,mcc,category,channel,merchant_country
+m_0000,Bistro #10,5812,restaurant,card_present,US
+m_0001,Sky Air #65,4511,airline,ecommerce,US
+m_0002,Daily Foods #9,5411,grocery,card_present,US
+m_0003,Bistro #73,5812,restaurant,card_present,US
+m_0004,Fresh Market #74,5411,grocery,card_present,US
+m_0005,Fuel Stop #6,5541,fuel,card_present,US
+m_0006,Gas & Go #19,5541,fuel,card_present,US
+m_0007,Highway Fuel #88,5541,fuel,card_present,US
+m_0008,Corner Grocery #48,5411,grocery,card_present,US
+m_0009,Fresh Market #80,5411,grocery,card_present,GB
+m_0010,Daily Foods #41,5411,grocery,card_present,GB
+m_0011,Noodle Bar #39,5814,fast_food,card_present,IN
+m_0012,Kitchen #11,5812,restaurant,card_present,US
+m_0013,Gas & Go #94,5541,fuel,card_present,US
+m_0014,Burger Stop #16,5814,fast_food,card_present,CA
+m_0015,Noodle Bar #20,5814,fast_food,card_present,US
+m_0016,Lucky Bets #98,7995,gambling,ecommerce,US
+m_0017,Gas & Go #44,5541,fuel,card_present,DE
+m_0018,Variety Shop #59,5999,retail,card_present,US
+m_0019,Green Basket #61,5411,grocery,card_present,US
+m_0020,Variety Shop #90,5999,retail,card_present,US
+m_0021,Tandoor #37,5812,restaurant,card_present,US
+m_0022,Tech World #3,5732,electronics,ecommerce,IN
+m_0023,Coin Exchange #64,6051,quasi_cash,ecommerce,US
+m_0024,Corner Grocery #95,5411,grocery,card_present,DE
+m_0025,Tandoor #11,5812,restaurant,card_present,US
+m_0026,Green Basket #18,5411,grocery,card_present,US
+m_0027,Coastal Airways #91,4511,airline,ecommerce,FR
+m_0028,Pizza Corner #30,5814,fast_food,card_present,US
+m_0029,Corner Grocery #85,5411,grocery,card_present,US
+m_0030,Kitchen #34,5812,restaurant,card_present,US
+m_0031,Grill House #79,5812,restaurant,card_present,US
+m_0032,Highway Fuel #66,5541,fuel,card_present,MX
+m_0033,Coin Exchange #59,6051,quasi_cash,ecommerce,CA
+m_0034,Deal Direct #51,5967,direct_marketing,ecommerce,DE
+m_0035,Pizza Corner #8,5814,fast_food,card_present,US
+m_0036,Daily Foods #21,5411,grocery,card_present,MX
+m_0037,Fresh Market #1,5411,grocery,card_present,CA
+m_0038,Gas & Go #79,5541,fuel,card_present,US
+m_0039,Daily Foods #20,5411,grocery,card_present,FR
+m_0040,Variety Shop #47,5999,retail,card_present,MX
+m_0041,Pizza Corner #60,5814,fast_food,card_present,US
+m_0042,Taco Spot #14,5814,fast_food,card_present,US
+m_0043,Tech World #89,5732,electronics,ecommerce,GB
+m_0044,Green Basket #19,5411,grocery,card_present,US
+m_0045,Variety Shop #39,5999,retail,card_present,IN
+m_0046,Global Remit #67,4829,money_transfer,ecommerce,FR
+m_0047,Kitchen #69,5812,restaurant,card_present,US
+m_0048,Highway Fuel #29,5541,fuel,card_present,US
+m_0049,General Store #31,5999,retail,card_present,DE
+m_0050,Sky Air #26,4511,airline,ecommerce,GB
+m_0051,Burger Stop #4,5814,fast_food,card_present,US
+m_0052,City Rides #89,4121,rideshare,ecommerce,US
+m_0053,Variety Shop #45,5999,retail,card_present,US
+m_0054,Coin Exchange #14,6051,quasi_cash,ecommerce,US
+m_0055,Kitchen #62,5812,restaurant,card_present,US
+m_0056,General Store #62,5999,retail,card_present,IN
+m_0057,Offer Club #85,5967,direct_marketing,ecommerce,US
+m_0058,Corner Grocery #62,5411,grocery,card_present,US
+m_0059,Deal Direct #12,5967,direct_marketing,ecommerce,US
+m_0060,Quick Cab #60,4121,rideshare,ecommerce,MX
+m_0061,Taco Spot #22,5814,fast_food,card_present,IN
+m_0062,Global Remit #84,4829,money_transfer,ecommerce,US
+m_0063,Daily Foods #85,5411,grocery,card_present,FR
+m_0064,Lucky Bets #3,7995,gambling,ecommerce,US
+m_0065,Fresh Market #68,5411,grocery,card_present,MX
+m_0066,Gadget Hub #28,5732,electronics,ecommerce,US
+m_0067,Corner Grocery #98,5411,grocery,card_present,US
+m_0068,Gas & Go #17,5541,fuel,card_present,US
+m_0069,Daily Foods #85,5411,grocery,card_present,GB
+m_0070,Gas & Go #65,5541,fuel,card_present,IN
+m_0071,Fresh Market #57,5411,grocery,card_present,US
+m_0072,City Rides #23,4121,rideshare,ecommerce,CA
+m_0073,Fresh Market #72,5411,grocery,card_present,CA
+m_0074,Daily Foods #14,5411,grocery,card_present,GB
+m_0075,Offer Club #36,5967,direct_marketing,ecommerce,US
+m_0076,Daily Foods #72,5411,grocery,card_present,US
+m_0077,Fresh Market #57,5411,grocery,card_present,IN
+m_0078,Kitchen #89,5812,restaurant,card_present,MX
+m_0079,Tandoor #65,5812,restaurant,card_present,US
+m_0080,Prepaid Hub #72,6051,quasi_cash,ecommerce,GB
+m_0081,Deal Direct #18,5967,direct_marketing,ecommerce,US
+m_0082,Noodle Bar #10,5814,fast_food,card_present,US
+m_0083,General Store #86,5999,retail,card_present,US
+m_0084,Kitchen #92,5812,restaurant,card_present,US
+m_0085,Home Goods #18,5999,retail,card_present,US
+m_0086,Coin Exchange #51,6051,quasi_cash,ecommerce,US
+m_0087,Offer Club #21,5967,direct_marketing,ecommerce,US
+m_0088,Tech World #44,5732,electronics,ecommerce,MX
+m_0089,Burger Stop #93,5814,fast_food,card_present,US
+m_0090,Tandoor #57,5812,restaurant,card_present,US
+m_0091,Electro Mart #80,5732,electronics,ecommerce,US
+m_0092,Bistro #30,5812,restaurant,card_present,MX
+m_0093,Global Remit #35,4829,money_transfer,ecommerce,US
+m_0094,Green Basket #97,5411,grocery,card_present,DE
+m_0095,Green Basket #52,5411,grocery,card_present,US
+m_0096,Daily Foods #90,5411,grocery,card_present,IN
+m_0097,Kitchen #55,5812,restaurant,card_present,US
+m_0098,Offer Club #82,5967,direct_marketing,ecommerce,US
+m_0099,Corner Grocery #9,5411,grocery,card_present,US
+m_0100,Bistro #44,5812,restaurant,card_present,US
+m_0101,Global Remit #80,4829,money_transfer,ecommerce,US
+m_0102,Corner Grocery #15,5411,grocery,card_present,US
+m_0103,Coin Exchange #26,6051,quasi_cash,ecommerce,US
+m_0104,Lucky Bets #38,7995,gambling,ecommerce,CA
+m_0105,Noodle Bar #45,5814,fast_food,card_present,CA
+m_0106,City Rides #2,4121,rideshare,ecommerce,MX
+m_0107,Corner Grocery #66,5411,grocery,card_present,US
+m_0108,Burger Stop #85,5814,fast_food,card_present,IN
+m_0109,Coastal Airways #70,4511,airline,ecommerce,US
+m_0110,Coastal Airways #89,4511,airline,ecommerce,US
+m_0111,Corner Grocery #91,5411,grocery,card_present,US
+m_0112,Tech World #7,5732,electronics,ecommerce,US
+m_0113,Coastal Airways #56,4511,airline,ecommerce,US
+m_0114,Daily Foods #65,5411,grocery,card_present,US
+m_0115,General Store #89,5999,retail,card_present,US
+m_0116,Kitchen #35,5812,restaurant,card_present,US
+m_0117,Noodle Bar #71,5814,fast_food,card_present,US
+m_0118,Grill House #28,5812,restaurant,card_present,US
+m_0119,Tandoor #11,5812,restaurant,card_present,US
+m_0120,Taco Spot #32,5814,fast_food,card_present,US
+m_0121,Noodle Bar #12,5814,fast_food,card_present,US
+m_0122,Daily Foods #3,5411,grocery,card_present,US
+m_0123,Bistro #75,5812,restaurant,card_present,CA
+m_0124,Coin Exchange #85,6051,quasi_cash,ecommerce,FR
+m_0125,Deal Direct #98,5967,direct_marketing,ecommerce,DE
+m_0126,Kitchen #37,5812,restaurant,card_present,MX
+m_0127,Gadget Hub #92,5732,electronics,ecommerce,CA
+m_0128,Offer Club #68,5967,direct_marketing,ecommerce,CA
+m_0129,Gadget Hub #88,5732,electronics,ecommerce,US
+m_0130,Highway Fuel #89,5541,fuel,card_present,IN
+m_0131,General Store #18,5999,retail,card_present,US
+m_0132,Home Goods #58,5999,retail,card_present,MX
+m_0133,Highway Fuel #69,5541,fuel,card_present,CA
+m_0134,General Store #59,5999,retail,card_present,US
+m_0135,City Rides #85,4121,rideshare,ecommerce,GB
+m_0136,Gas & Go #33,5541,fuel,card_present,GB
+m_0137,City Rides #94,4121,rideshare,ecommerce,FR
+m_0138,Electro Mart #59,5732,electronics,ecommerce,US
+m_0139,Pizza Corner #88,5814,fast_food,card_present,US
+m_0140,Kitchen #10,5812,restaurant,card_present,US
+m_0141,Highway Fuel #96,5541,fuel,card_present,US
+m_0142,General Store #2,5999,retail,card_present,CA
+m_0143,Burger Stop #89,5814,fast_food,card_present,US
+m_0144,Green Basket #60,5411,grocery,card_present,US
+m_0145,Taco Spot #40,5814,fast_food,card_present,DE
+m_0146,Send Money Fast #38,4829,money_transfer,ecommerce,IN
+m_0147,Pizza Corner #35,5814,fast_food,card_present,DE
+m_0148,Taco Spot #10,5814,fast_food,card_present,IN
+m_0149,Highway Fuel #34,5541,fuel,card_present,US
+m_0150,Prepaid Hub #15,6051,quasi_cash,ecommerce,US
+m_0151,Tech World #51,5732,electronics,ecommerce,US
+m_0152,Daily Foods #88,5411,grocery,card_present,US
+m_0153,Taco Spot #54,5814,fast_food,card_present,US
+m_0154,Grill House #1,5812,restaurant,card_present,US
+m_0155,Tandoor #16,5812,restaurant,card_present,US
+m_0156,Lucky Bets #95,7995,gambling,ecommerce,US
+m_0157,Tandoor #50,5812,restaurant,card_present,US
+m_0158,Global Remit #55,4829,money_transfer,ecommerce,US
+m_0159,Tech World #14,5732,electronics,ecommerce,FR
+m_0160,Corner Grocery #32,5411,grocery,card_present,CA
+m_0161,Global Remit #25,4829,money_transfer,ecommerce,US
+m_0162,Quick Cab #4,4121,rideshare,ecommerce,DE
+m_0163,Sky Air #93,4511,airline,ecommerce,CA
+m_0164,Daily Foods #58,5411,grocery,card_present,IN
+m_0165,Home Goods #63,5999,retail,card_present,US
+m_0166,Corner Grocery #22,5411,grocery,card_present,IN
+m_0167,Noodle Bar #33,5814,fast_food,card_present,US
+m_0168,Tech World #52,5732,electronics,ecommerce,MX
+m_0169,Variety Shop #86,5999,retail,card_present,US
+m_0170,Taco Spot #10,5814,fast_food,card_present,US
+m_0171,Daily Foods #71,5411,grocery,card_present,IN
+m_0172,Tandoor #55,5812,restaurant,card_present,IN
+m_0173,Fresh Market #23,5411,grocery,card_present,US
+m_0174,Kitchen #48,5812,restaurant,card_present,US
+m_0175,Bistro #96,5812,restaurant,card_present,US
+m_0176,Harbor Hotel #49,7011,hotel,ecommerce,US
+m_0177,Tandoor #36,5812,restaurant,card_present,GB
+m_0178,Highway Fuel #65,5541,fuel,card_present,US
+m_0179,Fuel Stop #12,5541,fuel,card_present,DE
+m_0180,Tandoor #83,5812,restaurant,card_present,US
+m_0181,Burger Stop #17,5814,fast_food,card_present,MX
+m_0182,Daily Foods #76,5411,grocery,card_present,GB
+m_0183,Pizza Corner #58,5814,fast_food,card_present,US
+m_0184,Kitchen #20,5812,restaurant,card_present,US
+m_0185,Highway Fuel #90,5541,fuel,card_present,GB
+m_0186,Home Goods #11,5999,retail,card_present,DE
+m_0187,Fuel Stop #30,5541,fuel,card_present,US
+m_0188,Highway Fuel #39,5541,fuel,card_present,US
+m_0189,Prepaid Hub #90,6051,quasi_cash,ecommerce,CA
+m_0190,Quick Cab #68,4121,rideshare,ecommerce,US
+m_0191,Prepaid Hub #29,6051,quasi_cash,ecommerce,US
+m_0192,Quick Cab #59,4121,rideshare,ecommerce,US
+m_0193,Kitchen #61,5812,restaurant,card_present,US
+m_0194,Fuel Stop #53,5541,fuel,card_present,US
+m_0195,Gadget Hub #25,5732,electronics,ecommerce,US
+m_0196,Pizza Corner #11,5814,fast_food,card_present,CA
+m_0197,Grill House #30,5812,restaurant,card_present,CA
+m_0198,Pizza Corner #47,5814,fast_food,card_present,GB
+m_0199,Home Goods #95,5999,retail,card_present,US
+m_0200,Lakeside Inn #26,7011,hotel,ecommerce,US
+m_0201,Kitchen #60,5812,restaurant,card_present,FR
+m_0202,Grill House #14,5812,restaurant,card_present,DE
+m_0203,Coin Exchange #29,6051,quasi_cash,ecommerce,US
+m_0204,Burger Stop #77,5814,fast_food,card_present,IN
+m_0205,Corner Grocery #4,5411,grocery,card_present,US
+m_0206,Send Money Fast #91,4829,money_transfer,ecommerce,US
+m_0207,Green Basket #94,5411,grocery,card_present,US
+m_0208,Corner Grocery #43,5411,grocery,card_present,US
+m_0209,Daily Foods #5,5411,grocery,card_present,CA
+m_0210,Grill House #43,5812,restaurant,card_present,GB
+m_0211,Burger Stop #36,5814,fast_food,card_present,US
+m_0212,Fresh Market #72,5411,grocery,card_present,US
+m_0213,Prepaid Hub #99,6051,quasi_cash,ecommerce,US
+m_0214,Coastal Airways #12,4511,airline,ecommerce,FR
+m_0215,Green Basket #70,5411,grocery,card_present,US
+m_0216,Jackpot Online #95,7995,gambling,ecommerce,US
+m_0217,Deal Direct #32,5967,direct_marketing,ecommerce,US
+m_0218,Sky Air #49,4511,airline,ecommerce,DE
+m_0219,Fresh Market #33,5411,grocery,card_present,US
+m_0220,Green Basket #47,5411,grocery,card_present,US
+m_0221,Bistro #34,5812,restaurant,card_present,MX
+m_0222,Tech World #39,5732,electronics,ecommerce,GB
+m_0223,Fresh Market #4,5411,grocery,card_present,GB
+m_0224,Coastal Airways #50,4511,airline,ecommerce,US
+m_0225,Quick Cab #17,4121,rideshare,ecommerce,IN
+m_0226,Jackpot Online #89,7995,gambling,ecommerce,US
+m_0227,Quick Cab #41,4121,rideshare,ecommerce,CA
+m_0228,Burger Stop #66,5814,fast_food,card_present,DE
+m_0229,Corner Grocery #53,5411,grocery,card_present,GB
+m_0230,Green Basket #21,5411,grocery,card_present,US
+m_0231,Send Money Fast #34,4829,money_transfer,ecommerce,IN
+m_0232,Home Goods #64,5999,retail,card_present,US
+m_0233,Send Money Fast #30,4829,money_transfer,ecommerce,MX
+m_0234,Corner Grocery #96,5411,grocery,card_present,US
+m_0235,Fuel Stop #38,5541,fuel,card_present,DE
+m_0236,Grill House #33,5812,restaurant,card_present,US
+m_0237,Gadget Hub #24,5732,electronics,ecommerce,US
+m_0238,Kitchen #42,5812,restaurant,card_present,US
+m_0239,Corner Grocery #65,5411,grocery,card_present,US
+m_0240,Fuel Stop #84,5541,fuel,card_present,CA
+m_0241,Burger Stop #61,5814,fast_food,card_present,US
+m_0242,Deal Direct #48,5967,direct_marketing,ecommerce,US
+m_0243,Fresh Market #7,5411,grocery,card_present,US
+m_0244,Corner Grocery #10,5411,grocery,card_present,MX
+m_0245,Tandoor #78,5812,restaurant,card_present,FR
+m_0246,Bistro #14,5812,restaurant,card_present,DE
+m_0247,Home Goods #28,5999,retail,card_present,GB
+m_0248,Fresh Market #27,5411,grocery,card_present,US
+m_0249,Send Money Fast #2,4829,money_transfer,ecommerce,US
+m_0250,Coastal Airways #24,4511,airline,ecommerce,US
+m_0251,General Store #64,5999,retail,card_present,US
+m_0252,Fuel Stop #51,5541,fuel,card_present,US
+m_0253,Variety Shop #12,5999,retail,card_present,US
+m_0254,Home Goods #53,5999,retail,card_present,US
+m_0255,Global Remit #7,4829,money_transfer,ecommerce,CA
+m_0256,Grill House #54,5812,restaurant,card_present,US
+m_0257,Noodle Bar #83,5814,fast_food,card_present,FR
+m_0258,Corner Grocery #1,5411,grocery,card_present,GB
+m_0259,Burger Stop #12,5814,fast_food,card_present,US
+m_0260,Pizza Corner #99,5814,fast_food,card_present,IN
+m_0261,Corner Grocery #83,5411,grocery,card_present,US
+m_0262,Quick Cab #95,4121,rideshare,ecommerce,US
+m_0263,Noodle Bar #21,5814,fast_food,card_present,US
+m_0264,Fuel Stop #50,5541,fuel,card_present,IN
+m_0265,Taco Spot #39,5814,fast_food,card_present,DE
+m_0266,Daily Foods #41,5411,grocery,card_present,IN
+m_0267,Daily Foods #12,5411,grocery,card_present,IN
+m_0268,Offer Club #82,5967,direct_marketing,ecommerce,CA
+m_0269,Quick Cab #79,4121,rideshare,ecommerce,US
+m_0270,Harbor Hotel #73,7011,hotel,ecommerce,FR
+m_0271,Corner Grocery #50,5411,grocery,card_present,US
+m_0272,Kitchen #6,5812,restaurant,card_present,US
+m_0273,Offer Club #86,5967,direct_marketing,ecommerce,FR
+m_0274,Coastal Airways #71,4511,airline,ecommerce,US
+m_0275,Lakeside Inn #40,7011,hotel,ecommerce,DE
+m_0276,Highway Fuel #48,5541,fuel,card_present,US
+m_0277,Burger Stop #1,5814,fast_food,card_present,US
+m_0278,General Store #58,5999,retail,card_present,US
+m_0279,Quick Cab #23,4121,rideshare,ecommerce,DE
+m_0280,Sky Air #17,4511,airline,ecommerce,US
+m_0281,Tandoor #65,5812,restaurant,card_present,US
+m_0282,Taco Spot #11,5814,fast_food,card_present,US
+m_0283,Lucky Bets #7,7995,gambling,ecommerce,US
+m_0284,Electro Mart #18,5732,electronics,ecommerce,IN
+m_0285,Fresh Market #25,5411,grocery,card_present,US
+m_0286,Green Basket #22,5411,grocery,card_present,IN
+m_0287,General Store #9,5999,retail,card_present,GB
+m_0288,Coastal Airways #21,4511,airline,ecommerce,CA
+m_0289,Tandoor #19,5812,restaurant,card_present,CA
+m_0290,Tandoor #27,5812,restaurant,card_present,MX
+m_0291,Fuel Stop #41,5541,fuel,card_present,CA
+m_0292,Tandoor #21,5812,restaurant,card_present,US
+m_0293,Home Goods #49,5999,retail,card_present,US
+m_0294,Fresh Market #99,5411,grocery,card_present,DE
+m_0295,Gas & Go #58,5541,fuel,card_present,CA
+m_0296,Fuel Stop #33,5541,fuel,card_present,US
+m_0297,Global Remit #95,4829,money_transfer,ecommerce,CA
+m_0298,Quick Cab #74,4121,rideshare,ecommerce,US
+m_0299,Fresh Market #57,5411,grocery,card_present,US

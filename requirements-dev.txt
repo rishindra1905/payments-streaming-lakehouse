@@ -1,0 +1,4 @@
+# Tests and linting (used by CI). Spark tests are skipped unless requirements-spark.txt is installed.
+-r requirements.txt
+pytest~=9.2
+ruff~=0.17.6
