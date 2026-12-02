@@ -1,5 +1,6 @@
 # Core: the generator, the light engine (DuckDB + delta-rs), model training and the report.
-numpy~=2.5
+# numpy 2.5 needs Python 3.12; allowing 2.4 keeps Python 3.11 working (requires-python >= 3.11).
+numpy>=2.4,<2.6
 pandas~=3.1
 pyarrow~=26.0
 duckdb~=2.0.1
